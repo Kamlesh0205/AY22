@@ -1,0 +1,555 @@
+body{
+    margin:0;
+    padding:0;
+    min-height:100vh;
+
+    overflow-x:hidden;
+    overflow-y:auto;
+
+    background:#020617;
+
+    color:white;
+
+    font-family:Arial,sans-serif;
+}
+
+.mission-control{
+
+    text-align:center;
+
+    z-index:2;
+
+    width:100%;
+
+    min-height:100vh;
+
+    padding:40px 20px;
+
+    box-sizing:border-box;
+}
+
+h1{
+    color:#FFD700;
+
+text-shadow:
+0 0 10px #FFD700,
+0 0 20px #FFD700,
+0 0 40px #FFA500,
+0 0 60px #FFA500;
+}
+
+h2{
+    color:#0ea5e9;
+}
+
+button{
+
+    margin-top:20px;
+
+    padding:15px 35px;
+
+    font-size:20px;
+
+    border:none;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    background:#0ea5e9;
+
+    color:white;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+/* Stars */
+
+   #stars{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    overflow:hidden;
+    z-index:-1;
+
+    animation:starsMove 50s linear infinite;
+}
+
+.star{
+    position:absolute;
+    background:white;
+    border-radius:50%;
+
+    animation:twinkle 3s infinite alternate;
+}
+
+@keyframes twinkle{
+    from{
+        opacity:0.2;
+        transform:scale(0.8);
+    }
+
+    to{
+        opacity:1;
+        transform:scale(1.4);
+    }
+}
+
+@keyframes starsMove{
+    from{
+        transform:translateY(0);
+    }
+
+    to{
+        transform:translateY(100px);
+    }
+}
+
+@keyframes starsMove{
+
+    from{
+        transform:translateY(0);
+    }
+
+    to{
+        transform:translateY(100px);
+    }
+
+}
+
+#countdown{
+    font-size:180px;
+    color:#FFD700;
+}
+
+#rocket{
+
+    position:absolute;
+
+    bottom:50px;
+
+    left:50%;
+
+    transform: translateX(-50%) rotate(-45deg);
+
+    font-size:100px;
+
+    animation:verticalLaunch 5s linear forwards;
+}
+@keyframes verticalLaunch{
+
+    0%{
+        bottom:50px;
+        transform:translateX(-50%) rotate(-45deg);
+    }
+
+    100%{
+        bottom:120vh;
+        transform:translateX(-50%) rotate(-45deg);
+        opacity:0;
+    }
+
+}
+@keyframes launch{
+
+    from{
+        transform:translateY(0);
+    }
+
+    to{
+        transform:translateY(-700px);
+    }
+
+}
+
+#planet{
+
+    font-size:220px;
+
+    animation:
+    pulse 2s infinite;
+
+    filter:
+    drop-shadow(0 0 30px gold)
+    drop-shadow(0 0 60px orange);
+}
+
+@keyframes pulse{
+
+    0%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.15);
+    }
+
+    100%{
+        transform:scale(1);
+    }
+
+}
+
+.birthday{
+
+    color:gold;
+
+    animation:glow 1.5s infinite alternate;
+}
+
+@keyframes glow{
+
+    from{
+        text-shadow:0 0 100px gold;
+    }
+
+    to{
+        text-shadow:
+        0 0 40px gold,
+        0 0 60px orange,
+        0 0 80px yellow;
+    }
+
+}
+
+.reward-panel{
+
+    margin-top:40px;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+}
+
+.reward-panel button{
+
+    background:#0ea5e9;
+
+    color:white;
+
+    border:none;
+
+    padding:15px 25px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+}
+
+.reward-panel button:hover{
+
+    transform:scale(1.05);
+}
+
+.card{
+    width:95%;
+    max-width:1000px;
+
+    margin:30px auto;
+
+    background:rgba(255,255,255,0.1);
+
+    backdrop-filter:blur(10px);
+
+    padding:25px;
+
+    border-radius:20px;
+
+    color:white;
+}
+
+.archive{
+
+    background:rgba(255,255,255,0.08);
+
+    padding:15px;
+
+    border-radius:15px;
+
+    width:250px;
+}
+
+.archive img{
+
+    width:220px;
+
+    height:220px;
+
+    object-fit:cover;
+
+    object-position:center;
+
+    border-radius:15px;
+
+    border:3px solid #38bdf8;
+
+    transition:0.4s;
+}
+
+.gallery{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    gap:20px;
+}
+
+.certificate{
+
+    background:rgba(255,255,255,0.08);
+
+    border:4px solid gold;
+
+    border-radius:20px;
+
+    padding:15px;
+
+    margin-top:30px;
+
+    color:white;
+
+    text-align:center;
+
+    box-shadow:0 0 20px gold;
+
+    width:95%;
+
+    margin-left:auto;
+
+    margin-right:auto;
+
+    box-sizing:border-box;
+}
+
+#stars{
+
+    animation:
+    starsMove 50s linear infinite,
+    twinkle 5s infinite alternate;
+}
+@keyframes twinkle{
+
+    from{
+        opacity: 1;
+    }
+
+    to{
+        opacity:2;
+    }
+
+}
+
+.shooting-star{
+
+    position:fixed;
+
+    width: 10px;
+    height:10px;
+
+    background:white;
+
+    border-radius:80%;
+
+    box-shadow:
+    0 0 40px white,
+    0 0 50px white;
+
+    z-index:-1;
+}
+
+#satellite{
+
+    position:fixed;
+
+    top:400px;
+
+    left:-180px;
+
+    font-size:100px;
+
+    z-index:-1;
+
+    animation:
+    satelliteMove 30s linear infinite;
+}
+
+@keyframes satelliteMove{
+
+    from{
+        left:-100px;
+    }
+
+    to{
+        left:150%;
+    }
+
+}
+
+#earth{
+
+    font-size:180px;
+
+    animation:
+    spinEarth 6s linear infinite;
+}
+
+@keyframes spinEarth{
+
+    from{
+        transform:rotate(0deg);
+    }
+
+    to{
+        transform:rotate(360deg);
+    }
+
+}
+
+#landingScene{
+
+    position:relative;
+
+    min-height:300px;
+}
+
+#landingRocket{
+
+    position:absolute;
+
+    left:50%;
+
+    font-size:80px;
+
+    animation:landing 4s ease-out forwards;
+
+    transform:translateX(-50%) rotate(315deg);
+}
+
+@keyframes landing{
+
+    0%{
+
+        top:-200px;
+
+        transform:translateX(-50%) rotate(315deg);
+    }
+
+    100%{
+
+        top:120px;
+
+        transform:translateX(-50%) rotate(315deg);
+    }
+
+}
+
+#launchArea{
+
+    position:relative;
+
+    min-height:400px;
+}
+
+html,
+body{
+    overflow-y: auto !important;
+    height: auto !important;
+}
+
+*{
+    max-height: none !important;
+}
+
+@media(max-width:768px){
+
+    h1{
+        font-size:48px;
+    }
+
+    h2{
+        font-size:28px;
+    }
+
+    #countdown{
+        font-size:100px;
+    }
+
+    .archive{
+        width:90%;
+    }
+
+    .archive img{
+        width:100%;
+        height:auto;
+    }
+
+    .certificate{
+        width:95%;
+        padding:15px;
+    }
+
+}
+
+.mission-control{
+    width:100%;
+    max-width:100%;
+    box-sizing:border-box;
+}
+
+#cakeSection{
+
+    margin-top:40px;
+
+    text-align:center;
+}
+
+#wishText{
+
+    color:#FFD700;
+
+    font-size:30px;
+
+    margin-bottom:15px;
+
+    text-shadow:
+    0 0 10px gold,
+    0 0 20px gold;
+}
+
+#candles{
+
+    font-size:50px;
+
+    margin-bottom:-10px;
+
+    transition:1s;
+}
+
+#cake{
+
+    font-size:180px;
+
+    animation:cakeBounce 2s infinite;
+}
+
+@keyframes cakeBounce{
+
+    0%,100%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-10px);
+    }
+}
